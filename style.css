@@ -1,0 +1,211 @@
+*{ background-color: rgb(255,255,255);
+    margin-left: 28px;
+    border: 0vw;
+    box-sizing: border-box;
+}
+h3{
+    color: RGB(102, 102, 102);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 550;
+    line-height: 1.8vw;
+}
+.one{ font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    font-weight: 600;
+    color: RGB(5, 7, 84);
+    text-align: left;
+    margin-left: 48px;
+}
+.two{ width: 25vw;
+    filter: grayscale(10);
+  
+}
+.three{font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: 20px;
+  color:RGB(0, 14, 84);
+  text-align: left;
+}
+.four{ color: RGB(38, 54, 78);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: 0.5vw;
+    text-underline-offset: 0.8vw;
+    text-decoration-thickness: 0.15vw;
+    margin-bottom: 1vw;
+}
+.five{
+    margin-left: 31vw;
+    margin-top: -50.5vw;
+}
+.six{  margin-left: 60vw;
+    margin-top: -46.5vw;
+}
+.seven{
+  margin-left: 28px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: RGB(51, 51, 51);
+  text-align: left;
+  margin-top: 7vw;
+  
+}
+
+.eight{
+    text-decoration: underline;
+    text-decoration-color: rgb(124,197,247);
+    text-decoration-style: ;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: RGB(102, 102, 102);
+    font-size: 16px;
+    text-align: left;
+    margin-left: 28px;
+}
+.nine{ margin-left: 31vw;
+    margin-top: -42.3vw;
+}
+.ten{ margin-left: 60vw;
+    margin-top: -35.35vw;
+}
+.eleven{ background-color: rgb(213,234,243);
+    margin-left: 4vw;
+    margin-right: 57vw;
+    margin-top: 5vw;
+    padding: 3vw;
+    border-radius: 1vw;
+    padding-bottom: 1.5vw;
+}
+.twelve{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 48px;
+    font-weight: 600;
+    color: RGB(51, 51, 51);
+    text-align: left;
+   margin-top: 18vw;
+}
+.thirteen{
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    color: RGB(102, 102, 102);
+    text-align: left;
+   margin-top: auto;
+}
+.fourteen{
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgb(0,63,175);
+    text-align: left;
+   margin-top: auto;
+}
+.fifteen{ margin-left: 0vw;
+    width: 384px;
+    border-radius: 1vw;
+    
+}
+.sixteen{
+    background-color: rgb(224,213,192);
+    margin-left: 4vw;
+    margin-right: 57vw;
+    margin-top: 14vw;
+    margin-bottom: 10vw;
+    padding: 3vw;
+    border-radius: 1vw;
+    padding-bottom: 1.5vw;
+}
+.seventeen{
+    background-color:rgb(238,239,189);
+    margin-left: 45vw;
+    margin-right: 17vw;
+    margin-top: -61vw;
+    padding: 3vw;
+    border-radius: 1vw;
+    padding-bottom: 1.5vw;
+}
+.eighteen{ background-color:rgb(223,213,232);
+    margin-left: 45vw;
+    margin-right: 17vw;
+    margin-top: -74vw;
+    padding: 3vw;
+    border-radius: 1vw;
+    padding-bottom: 1.5vw;
+
+}
+#one{  font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: RGB(51, 51, 51);
+    margin-top: 2vw;
+   margin-left: 0vw;
+   background-color: rgb(213,234,243);
+}
+#two{ font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: RGB(0, 0, 0);
+    margin-top: 2vw;
+   margin-left: 0vw;
+   background-color: rgb(213,234,243);
+}
+#three{
+    background-color:transparent ;
+    color: rgb(0,32,138);
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    margin-left: 0vw;
+}
+#four{ font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: RGB(51, 51, 51);
+    margin-top: 2vw;
+   margin-left: 0vw;
+   background-color: rgb(224,213,192);
+}
+#five{ font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: RGB(0, 0, 0);
+    margin-top: 2vw;
+   margin-left: 0vw;
+ background-color: rgb(224,213,192);
+}
+#six{ font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: RGB(51, 51, 51);
+    margin-top: 2vw;
+   margin-left: 0vw;
+   background-color: rgb(238,239,189);
+}
+#seven{ font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: RGB(0, 0, 0);
+    margin-top: 2vw;
+   margin-left: 0vw;
+ background-color: rgb(238,239,189);
+}
+#eight{ 
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: RGB(51, 51, 51);
+    margin-top: 2vw;
+   margin-left: 0vw;
+   background-color: rgb(223,213,232);
+}
+#nine{ font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    color: RGB(0, 0, 0);
+    margin-top: 2vw;
+   margin-left: 0vw;
+ background-color: rgb(223,213,232);
+}
